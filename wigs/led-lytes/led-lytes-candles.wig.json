@@ -4,7 +4,7 @@
     "wig_id": "6be9891c-a37b-4fba-a34a-aa63d1ce8f2b",
     "brand": "LED Lytes",
     "kind": "candles",
-    "notes": "The original remote is lost. The codes come from the JYSK Kristjan and Simulflame files in Flipper-IRDB and were tried on the candles. 4h and 8h: the candles blink to confirm, but the switch-off itself was not checked.",
+    "notes": "The original remote is lost. The codes come from the JYSK Kristjan and Simulflame files in Flipper-IRDB and were tried on the candles. 4h and 8h: the candles blink to confirm, but the switch-off itself was not checked. Brightness seems to have only two levels, so Up and Down act as high and low.",
     "origin": "converted",
     "identifiers": {
         "asin": "B01K8S3OYM"
