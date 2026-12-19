@@ -34,7 +34,7 @@ description yet.
 Use your browser's find to search this page by brand, kind, model or
 product identifier.
 
-10 wig(s).
+11 wig(s).
 
 | Brand | Kind | Model | Wig | Fittings | Proven | Fitted by | Identifiers |
 |---|---|---|---|---:|---:|---|---|
@@ -47,6 +47,7 @@ product identifier.
 | Komeco | ac | KOS 09QC 3HX | [Komeco KOS 09QC 3HX](wigs/komeco/komeco-ac-kos-09qc-3hx-perfect-fit.wig.json) | 1 |  | Marcos |  |
 | WInix | fan | 5500 | [Winix Air Purifier](wigs/winix/winix-fan-5500-perfect-fit.wig.json) | 1 |  | kenobob |  |
 | Beretta | ac | Breva EX 12000-1 E | [Beretta Breva EX](wigs/beretta/beretta-ac-breva-ex-12000-1-e.wig.json) | 0 |  |  |  |
+| LED Lytes | candles |  | [LED Lytes Square Candles](wigs/led-lytes/led-lytes-candles.wig.json) | 0 |  |  | asin: B01K8S3OYM |
 | Levoit | fan | LTF-F362-WUK | [Levoit Classic Tower Fan](wigs/levoit/levoit-fan-ltf-f362-wuk.wig.json) | 0 |  |  |  |
 
 ---
