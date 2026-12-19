@@ -34,7 +34,7 @@ description yet.
 Use your browser's find to search this page by brand, kind, model or
 product identifier.
 
-11 wig(s).
+12 wig(s).
 
 | Brand | Kind | Model | Wig | Fittings | Proven | Fitted by | Identifiers |
 |---|---|---|---|---:|---:|---|---|
@@ -49,6 +49,7 @@ product identifier.
 | Beretta | ac | Breva EX 12000-1 E | [Beretta Breva EX](wigs/beretta/beretta-ac-breva-ex-12000-1-e.wig.json) | 0 |  |  |  |
 | LED Lytes | candles |  | [LED Lytes Square Candles](wigs/led-lytes/led-lytes-candles.wig.json) | 0 |  |  | asin: B01K8S3OYM |
 | Levoit | fan | LTF-F362-WUK | [Levoit Classic Tower Fan](wigs/levoit/levoit-fan-ltf-f362-wuk.wig.json) | 0 |  |  |  |
+| ThundeaL | projector | TD80W | [ThundeaL TD80W](wigs/thundeal/thundeal-projector-td80w.wig.json) | 0 |  |  | fcc_id: 2BA3C-H89 |
 
 ---
 
