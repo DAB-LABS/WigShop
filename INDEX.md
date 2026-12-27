@@ -34,7 +34,7 @@ description yet.
 Use your browser's find to search this page by brand, kind, model or
 product identifier.
 
-14 wig(s).
+23 wig(s).
 
 | Brand | Kind | Model | Wig | Fittings | Proven | Fitted by | Identifiers |
 |---|---|---|---|---:|---:|---|---|
@@ -44,10 +44,19 @@ product identifier.
 | Daikin | ac | FTXS50KVM | [Daikin FTXS50KVM](wigs/daikin/daikin-ac-ftxs50kvm-perfect-fit.wig.json) | 1 |  | Andre Mello |  |
 | DEWENWILS | outlet | HRS103W | [Remote Control Outlet Switch](wigs/dewenwils/dewenwils-outlet-hrs103w-perfect-fit.wig.json) | 1 |  | David | asin: B0FXFPNVKY |
 | Dreo | fan | DR-HAF004S | [Live Fan](wigs/dreo/dreo-fan-dr-haf004s-perfect-fit.wig.json) | 1 |  | Kevin | asin: B0D25XNX7P; upc: 810142853101 |
+| Fosi Audio | amplifier | BT20A MAX | [Fosi BT20A MAX](wigs/fosi-audio/fosi-audio-amplifier-bt20a-max-perfect-fit.wig.json) | 1 |  | Drew | asin: B0GDDNQSZQ |
+| Fosi Audio | preamp | P4 | [Fosi P4](wigs/fosi-audio/fosi-audio-preamp-p4-perfect-fit.wig.json) | 1 |  | Drew | asin: B0DR2GKYW3 |
+| Fosi Audio | preamp | ZP3 | [Fosi ZP3](wigs/fosi-audio/fosi-audio-preamp-zp3-perfect-fit.wig.json) | 1 |  | Drew | asin: B0F9KP5SLH |
+| Fosi Audio | receiver | ZD3 | [Fosi ZD3](wigs/fosi-audio/fosi-audio-receiver-zd3-perfect-fit.wig.json) | 1 |  | Drew | asin: B0DHXH9RLZ; fcc_id: 2A4LX-ZD3 |
+| Honeywell | fan | HYF290B | [Honeywell QuietSet8](wigs/honeywell/honeywell-fan-hyf290b-perfect-fit.wig.json) | 1 |  | Drew | asin: B01N0LQJN6; oem: Intertek |
 | Komeco | ac | KOS 09QC 3HX | [Komeco KOS 09QC 3HX](wigs/komeco/komeco-ac-kos-09qc-3hx-perfect-fit.wig.json) | 1 |  | Marcos |  |
+| Pelonis | heater | HO-0280 | [Pelonis HO-0280](wigs/pelonis/pelonis-heater-ho-0280-perfect-fit.wig.json) | 1 |  | Drew | oem: Intertek; upc: 75054510500 |
 | WInix | fan | 5500 | [Winix Air Purifier](wigs/winix/winix-fan-5500-perfect-fit.wig.json) | 1 |  | kenobob |  |
 | AIC | airpurifier | XJ-4000 | [AIC XJ-4000 Air Purifier](wigs/aic/aic-airpurifier-xj-4000.wig.json) | 0 |  |  |  |
 | Beretta | ac | Breva EX 12000-1 E | [Beretta Breva EX](wigs/beretta/beretta-ac-breva-ex-12000-1-e.wig.json) | 0 |  |  |  |
+| Fosi Audio | amplifier | BL20A | [Fosi BL20A](wigs/fosi-audio/fosi-audio-amplifier-bl20a.wig.json) | 0 |  |  |  |
+| Fosi Audio | amplifier | DA2021A/DA2120C | [Fosi DA2021A/DA2120C](wigs/fosi-audio/fosi-audio-amplifier-da2021a.wig.json) | 0 |  |  |  |
+| Fosi Audio | amplifier | HT4S | [Fosi HT4S](wigs/fosi-audio/fosi-audio-amplifier-ht4s.wig.json) | 0 |  |  | asin: B0CYQ1B598 |
 | LED Lytes | candles |  | [LED Lytes Square Candles](wigs/led-lytes/led-lytes-candles.wig.json) | 0 |  |  | asin: B01K8S3OYM |
 | Levoit | fan | LTF-F362-WUK | [Levoit Classic Tower Fan](wigs/levoit/levoit-fan-ltf-f362-wuk.wig.json) | 0 |  |  |  |
 | SoulBay | light | LC004RS | [LED Rechargable Candles](wigs/soulbay/soulbay-light-lc004rs.wig.json) | 0 |  |  |  |
